@@ -1,27 +1,9 @@
-# 🤖 AtomChat-AI
+# AtomChat-AI
 
-An AI-powered chatbot built using LLMs with emotion detection and real-time interaction.
+> **Status: idea only.** This repository contains no code yet, so there is nothing to install or run.
 
-## 🚀 Features
-- Intelligent conversation using LLM
-- Emotion classification
-- Real-time responses
-- REST API support
+The plan is a chatbot that answers with a large language model and also recognises the emotion in a message.
 
-## 🛠️ Tech Stack
-- Python
-- FastAPI
-- Transformers
-- SQL / MS SQL
-- Docker (if used)
+Planned parts: Python, FastAPI, Hugging Face Transformers, an SQL database.
 
-## 📂 Project Structure
-Explain your folder structure here.
-
-## ⚙️ Installation
-
-```bash
-git clone https://github.com/chaturvedtejas/AtomChat-AI.git
-cd AtomChat-AI
-pip install -r requirements.txt
-uvicorn app.main:app --reload
+Working chatbots by the same author: [AI-Chatbot-for-FAQs](https://github.com/chaturvedtejas/AI-Chatbot-for-FAQs) and [AI-Assistant-](https://github.com/chaturvedtejas/AI-Assistant-).
